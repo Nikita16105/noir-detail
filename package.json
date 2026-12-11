@@ -1,0 +1,9 @@
+{
+  "name": "noir-detail",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Демонстрационный сайт детейлинг-центра NOIR DETAIL (статический HTML, CSS и JavaScript без сборки)",
+  "scripts": {
+    "start": "npx --yes serve . -l 3000"
+  }
+}
